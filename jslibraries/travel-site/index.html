@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Japan</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- AOS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Glide -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.min.css">
+
+<!-- Lightbox -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+
+<!-- Leaflet -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+
+<body>
+
+<header>
+<h1>Explore Japan</h1>
+<p>Discover culture, food, and beautiful destinations</p>
+</header>
+
+<section class="hero">
+<div class="glide">
+<div class="glide__track" data-glide-el="track">
+<ul class="glide__slides">
+<li class="glide__slide">
+<img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?w=1200">
+</li>
+<li class="glide__slide">
+<img src="https://images.unsplash.com/photo-1505069446780-4ef442b5207f?w=1200">
+</li>
+<li class="glide__slide">
+<img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1200">
+</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section data-aos="fade-up">
+<h2>Photo Gallery</h2>
+
+<div class="gallery">
+<a href="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=1200" data-lightbox="japan">
+<img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=400">
+</a>
+
+<a href="https://images.unsplash.com/photo-1492571350019-22de08371fd3?w=1200" data-lightbox="japan">
+    <img src="https://images.unsplash.com/photo-1492571350019-22de08371fd3?w=400">
+    </a>
+    
+
+<a href="https://images.unsplash.com/photo-1505069446780-4ef442b5207f?w=1200" data-lightbox="japan">
+<img src="https://images.unsplash.com/photo-1505069446780-4ef442b5207f?w=400">
+</a>
+
+<a href="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200" data-lightbox="japan">
+<img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400">
+</a>
+</div>
+</section>
+
+<section data-aos="fade-up">
+<h2>Popular Destinations Map</h2>
+<div id="map"></div>
+</section>
+
+<section data-aos="fade-up">
+<h2>Best Seasons to Visit</h2>
+<canvas id="travelChart"></canvas>
+</section>
+
+<footer>
+<p>Travel Website Project</p>
+</footer>
+
+<!-- Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/@glidejs/glide"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
